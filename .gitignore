@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 大数据不入 git（放置位置与来源见 data/README.md）
+data/emt/*
+!data/emt/.gitkeep
+data/hesta/*.h5ad
+data/hesta/sections/*
+!data/hesta/sections/.gitkeep
+

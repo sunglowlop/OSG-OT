@@ -1,0 +1,68 @@
+{
+  "Ventricular myocardium": [
+    "MYH7",
+    "SLC8A1",
+    "ERBB4",
+    "FGF12",
+    "NAV1",
+    "SORBS2",
+    "TBX20",
+    "HEY2",
+    "CDKN1C",
+    "IRX3",
+    "BMP10",
+    "S1PR1",
+    "GJA5",
+    "ENG",
+    "NOG",
+    "NOTCH1",
+    "ETS1",
+    "TNNT2",
+    "TTN",
+    "PLN"
+  ],
+  "Atrial myocardium": [
+    "MYH6",
+    "PAM",
+    "EPHA4"
+  ],
+  "Endocardium": [
+    "PLVAP",
+    "TFPI",
+    "CGNL1",
+    "CDH11",
+    "ECE1"
+  ],
+  "Epicardium": [
+    "TBX18",
+    "WT1",
+    "TCF21",
+    "MEIS2",
+    "IGF2"
+  ],
+  "Outflow & cushions": [
+    "ELN",
+    "CXCL12",
+    "FSTL1",
+    "MYH10",
+    "FLNA",
+    "HAPLN1",
+    "VCAN",
+    "ID2",
+    "ENG",
+    "DPYSL3",
+    "PTN",
+    "LGALS1"
+  ],
+  "Vessels & mesenchyme": [
+    "PECAM1",
+    "ACTA2",
+    "CNN1",
+    "RGS5",
+    "TAGLN",
+    "ELN",
+    "IGF2",
+    "MARCKS",
+    "CXCL12"
+  ]
+}

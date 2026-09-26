@@ -1,0 +1,25 @@
+organ,group,panel,rank,gene,score,source
+heart,heart_ventricular,A,1,NPPA,29.813453674316406,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart,heart_ventricular,A,2,NPPB,28.95045661926269,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart,heart_ventricular,A,3,MYH6,19.531763076782227,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart,heart_ventricular,B,1,MYH7,41.33338928222656,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart,heart_ventricular,B,2,MYL2,23.032527923583984,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart,heart_ventricular,B,3,FGF12,15.935684204101562,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart,heart_atrial,A,1,MYL3,17.284875869750977,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart,heart_atrial,A,2,NPPB,11.229891777038574,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart,heart_atrial,A,3,TNNI1,5.30759334564209,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart,heart_atrial,B,1,PAM,23.875030517578125,2b row 1 Atrial myocardium
+heart,heart_atrial,B,2,MYH6,20.80829620361328,2b row 1 Atrial myocardium
+heart,heart_atrial,B,3,EPHA4,10.196688652038574,2b row 1 Atrial myocardium
+liver,liver_hepatoblast,A,1,SPINK1,192.21630859375,pool Hepatoblasts
+liver,liver_hepatoblast,A,2,AFP,89.49978637695312,pool Hepatoblasts
+liver,liver_hepatoblast,A,3,DLK1,30.385358810424805,pool Hepatoblasts
+liver,liver_hepatoblast,B,1,ALB,136.9159393310547,pool Hepatocytes & Erythrocytes
+liver,liver_hepatoblast,B,2,APOC3,70.43998718261719,pool Hepatocytes & Erythrocytes
+liver,liver_hepatoblast,B,3,APOA1,64.77289581298828,pool Hepatocytes & Erythrocytes
+liver,liver_hepatocyte,A,1,SERPINA1,60.2876091003418,pool Hepatocytes & Erythrocytes
+liver,liver_hepatocyte,A,2,AFP,37.55504989624024,pool Hepatocytes & Erythrocytes
+liver,liver_hepatocyte,A,3,FGB,7.282046318054199,pool Hepatocytes & Erythrocytes
+liver,liver_hepatocyte,B,1,APOC3,28.33216857910156,pool Hepatocytes & Erythrocytes
+liver,liver_hepatocyte,B,2,GSTA1,22.53385353088379,pool Hepatocytes & Erythrocytes
+liver,liver_hepatocyte,B,3,TTR,11.62213897705078,pool Hepatocytes & Erythrocytes

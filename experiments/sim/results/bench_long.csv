@@ -1,0 +1,76 @@
+method,mse,metric
+TIGON,0.000766775,velocity
+TIGON,0.000813022,velocity
+TIGON,0.000998393,velocity
+TIGON,0.000906236,velocity
+TIGON,0.00078258,velocity
+Balanced OT,0.00133219,velocity
+Balanced OT,0.001199975,velocity
+Balanced OT,0.001528953,velocity
+Balanced OT,0.001201513,velocity
+Balanced OT,0.001267979,velocity
+TrajectoryNet,0.004994542,velocity
+TrajectoryNet,0.004976505,velocity
+TrajectoryNet,0.004957934,velocity
+TrajectoryNet,0.00501204,velocity
+TrajectoryNet,0.00497164,velocity
+MIOFlow,0.002324216,velocity
+MIOFlow,0.001677848,velocity
+MIOFlow,0.001519717,velocity
+MIOFlow,0.000907653,velocity
+MIOFlow,0.000816652,velocity
+TIGON,0.043162541,growth
+TIGON,0.082624085,growth
+TIGON,0.13904379,growth
+TIGON,0.116052958,growth
+TIGON,0.11448111,growth
+Balanced OT,0.2615274,growth
+Balanced OT,0.249168683,growth
+Balanced OT,0.310806184,growth
+Balanced OT,0.187341821,growth
+Balanced OT,0.24756659,growth
+TrajectoryNet,0.757213861,growth
+TrajectoryNet,0.668804639,growth
+TrajectoryNet,0.69263122,growth
+TrajectoryNet,0.794193444,growth
+TrajectoryNet,0.791490155,growth
+MIOFlow,0.859047619,growth
+MIOFlow,0.859047619,growth
+MIOFlow,0.859047619,growth
+MIOFlow,0.859047619,growth
+MIOFlow,0.859047619,growth
+TIGON,0.010551059,trajectory
+TIGON,0.011384407,trajectory
+TIGON,0.015616118,trajectory
+TIGON,0.013354277,trajectory
+TIGON,0.012181557,trajectory
+Balanced OT,0.014181781,trajectory
+Balanced OT,0.014661604,trajectory
+Balanced OT,0.016079171,trajectory
+Balanced OT,0.013209524,trajectory
+Balanced OT,0.014362073,trajectory
+TrajectoryNet,0.008415529,trajectory
+TrajectoryNet,0.00850535,trajectory
+TrajectoryNet,0.008438819,trajectory
+TrajectoryNet,0.008287324,trajectory
+TrajectoryNet,0.008351277,trajectory
+MIOFlow,0.017650559,trajectory
+MIOFlow,0.014307163,trajectory
+MIOFlow,0.012543221,trajectory
+MIOFlow,0.009209892,trajectory
+MIOFlow,0.010480605,trajectory
+OSG-OT,0.00033460462763579935,velocity
+OSG-OT,0.00041101403964777716,velocity
+OSG-OT,0.00034214831107406437,velocity
+OSG-OT,0.00040466869892512113,velocity
+OSG-OT,0.00032983382634731265,velocity
+OSG-OT,0.0004941066425218661,growth
+OSG-OT,0.0007197818647167017,growth
+OSG-OT,0.0011911187891090887,growth
+OSG-OT,0.000523403489363625,growth
+OSG-OT,0.001339757394314641,growth
+OSG-OT,0.009263487346419658,trajectory
+OSG-OT,0.006470076118691138,trajectory
+OSG-OT,0.007296594574499098,trajectory
+OSG-OT,0.005965672525428891,trajectory
+OSG-OT,0.007930408191306868,trajectory

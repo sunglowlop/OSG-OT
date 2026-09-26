@@ -1,0 +1,37 @@
+stage_idx,stage,celltype,mass
+0,CS14-15,Ventricular myocardium,0.3182933333333333
+0,CS14-15,Atrial myocardium,0.23866666666666667
+0,CS14-15,Endocardium,0.10490666666666668
+0,CS14-15,Epicardium,0.09824
+0,CS14-15,Outflow & cushions,0.23989333333333335
+0,CS14-15,Vessels & mesenchyme,0.0
+1,CS17,Ventricular myocardium,1.004782269011391
+1,CS17,Atrial myocardium,0.4123234063902549
+1,CS17,Endocardium,0.0812670392462981
+1,CS17,Epicardium,0.0
+1,CS17,Outflow & cushions,0.19160951648534513
+1,CS17,Vessels & mesenchyme,0.0
+2,CS18,Ventricular myocardium,1.483953810590227
+2,CS18,Atrial myocardium,0.43856955323533436
+2,CS18,Endocardium,0.0
+2,CS18,Epicardium,0.1476840172758674
+2,CS18,Outflow & cushions,0.0
+2,CS18,Vessels & mesenchyme,0.04633036465122677
+3,CS19,Ventricular myocardium,2.0844116652645868
+3,CS19,Atrial myocardium,0.17498941759847192
+3,CS19,Endocardium,0.13348324477262075
+3,CS19,Epicardium,0.0
+3,CS19,Outflow & cushions,0.0
+3,CS19,Vessels & mesenchyme,0.0571628304325245
+4,CS20,Ventricular myocardium,2.0599963714333502
+4,CS20,Atrial myocardium,0.0476852985858978
+4,CS20,Endocardium,0.0
+4,CS20,Epicardium,0.0
+4,CS20,Outflow & cushions,0.0
+4,CS20,Vessels & mesenchyme,0.6113499249072997
+5,CS23,Ventricular myocardium,2.401458953753307
+5,CS23,Atrial myocardium,0.0863932589967543
+5,CS23,Endocardium,0.0
+5,CS23,Epicardium,0.34415466220755514
+5,CS23,Outflow & cushions,0.0006940778057461146
+5,CS23,Vessels & mesenchyme,0.0427878139291632

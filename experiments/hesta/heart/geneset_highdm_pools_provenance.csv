@@ -1,0 +1,62 @@
+gene,pools,in_old_3016,added_now,detection_rate
+MYH7,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.7491
+SLC8A1,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.6034
+ERBB4,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.4014
+FGF12,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.2465
+NAV1,e/g:Ventricular myocardium; h:heart_ventricular:mature,0,1,0.2686
+SORBS2,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.5233
+TBX20,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.132
+HEY2,e/g:Ventricular myocardium; h:heart_ventricular:mature,0,1,0.0919
+CDKN1C,e/g:Ventricular myocardium; h:heart_ventricular:early,0,1,0.0
+IRX3,e/g:Ventricular myocardium; h:heart_ventricular:early,0,1,0.0437
+BMP10,e/g:Ventricular myocardium; h:heart_ventricular:early,1,0,0.0213
+S1PR1,e/g:Ventricular myocardium; h:heart_ventricular:early,0,1,0.0562
+GJA5,e/g:Ventricular myocardium; h:heart_ventricular:early,1,0,0.0864
+ENG,e/g:Ventricular myocardium; e/g:Outflow & cushions; h:heart_ventricular:early,0,1,0.1974
+NOG,e/g:Ventricular myocardium; h:heart_ventricular:early,0,1,0.0128
+NOTCH1,e/g:Ventricular myocardium; h:heart_ventricular:early,0,1,0.0854
+ETS1,e/g:Ventricular myocardium; h:heart_ventricular:early,0,1,0.0623
+TNNT2,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.8335
+TTN,e/g:Ventricular myocardium; h:heart_ventricular:mature,1,0,0.7447
+PLN,e/g:Ventricular myocardium; h:heart_ventricular:mature,0,1,0.457
+MYH6,e/g:Atrial myocardium; h:heart_ventricular:early; h:heart_atrial:early; h:heart_atrial:early; h:heart_atrial:mature; h:heart_atrial:mature,1,0,0.4372
+PAM,e/g:Atrial myocardium; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.3779
+EPHA4,e/g:Atrial myocardium; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.0631
+PLVAP,e/g:Endocardium,1,0,0.0781
+TFPI,e/g:Endocardium,1,0,0.1069
+CGNL1,e/g:Endocardium,1,0,0.1571
+CDH11,e/g:Endocardium,1,0,0.1607
+ECE1,e/g:Endocardium,1,0,0.11
+TBX18,e/g:Epicardium,1,0,0.0425
+WT1,e/g:Epicardium,1,0,0.0182
+TCF21,e/g:Epicardium,1,0,0.0638
+MEIS2,e/g:Epicardium,1,0,0.2326
+IGF2,e/g:Epicardium; e/g:Vessels & mesenchyme,1,0,0.6654
+ELN,e/g:Outflow & cushions; e/g:Vessels & mesenchyme,1,0,0.2028
+CXCL12,e/g:Outflow & cushions; e/g:Vessels & mesenchyme,1,0,0.2288
+FSTL1,e/g:Outflow & cushions,1,0,0.4376
+MYH10,e/g:Outflow & cushions,1,0,0.2999
+FLNA,e/g:Outflow & cushions,1,0,0.2693
+HAPLN1,e/g:Outflow & cushions,1,0,0.0999
+VCAN,e/g:Outflow & cushions,1,0,0.3676
+ID2,e/g:Outflow & cushions,1,0,0.1914
+DPYSL3,e/g:Outflow & cushions,0,1,0.2502
+PTN,e/g:Outflow & cushions,0,1,0.2606
+LGALS1,e/g:Outflow & cushions,0,1,0.5544
+PECAM1,e/g:Vessels & mesenchyme,1,0,0.0717
+ACTA2,e/g:Vessels & mesenchyme,1,0,0.3476
+CNN1,e/g:Vessels & mesenchyme,0,1,0.1975
+RGS5,e/g:Vessels & mesenchyme,0,1,0.1834
+TAGLN,e/g:Vessels & mesenchyme,1,0,0.3252
+MARCKS,e/g:Vessels & mesenchyme,1,0,0.3547
+NPPA,h:heart_ventricular:early; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.729
+NPPB,h:heart_ventricular:early; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.2179
+MYL7,h:heart_ventricular:early; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.9226
+MYL4,h:heart_ventricular:early; h:heart_atrial:early; h:heart_atrial:mature,0,1,0.8134
+TNNI1,h:heart_ventricular:early; h:heart_atrial:early; h:heart_atrial:mature,0,1,0.8073
+MYL2,h:heart_ventricular:mature; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.6365
+MYL3,h:heart_ventricular:mature; h:heart_atrial:early; h:heart_atrial:mature,0,1,0.8154
+TNNI3,h:heart_ventricular:mature; h:heart_atrial:early; h:heart_atrial:mature,0,1,0.5496
+MYBPC3,h:heart_ventricular:mature; h:heart_atrial:early; h:heart_atrial:mature,0,1,0.5187
+RYR2,h:heart_ventricular:mature; h:heart_atrial:early; h:heart_atrial:mature,1,0,0.4166
+ATP2A2,h:heart_ventricular:mature; h:heart_atrial:early; h:heart_atrial:mature,0,1,0.4359

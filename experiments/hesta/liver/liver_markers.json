@@ -1,0 +1,38 @@
+{
+  "Hepatoblasts": [
+    "SPINK1",
+    "DLK1",
+    "AFP",
+    "TBX3",
+    "PROX1",
+    "HNF4A"
+  ],
+  "Hepatocytes & Erythrocytes": [
+    "AFP",
+    "APOA1",
+    "APOC3",
+    "TTR",
+    "FGB",
+    "AHSG",
+    "SERPINA1",
+    "ALB",
+    "GSTA1",
+    "ASGR1",
+    "CYP3A7"
+  ],
+  "Cholangiocytes": [
+    "CD24",
+    "KRT19",
+    "KRT7",
+    "SOX9",
+    "HNF1B",
+    "EPCAM"
+  ],
+  "Hepatic stellate cells": [
+    "COL1A1",
+    "DES",
+    "ACTA2",
+    "VIM",
+    "PDGFRB"
+  ]
+}

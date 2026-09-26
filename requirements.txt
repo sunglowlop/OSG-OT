@@ -1,0 +1,25 @@
+# OSG-OT 依赖（Python 3.12；版本锁定自开发环境，2026-09-24 pip freeze）
+# 先按文件末尾说明装 PyTorch，再 pip install -r requirements.txt
+
+numpy==2.4.3
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.9.0
+anndata==0.12.14
+h5py==3.16.0
+scanpy==1.12.2            # HESTA 预处理（normalize/HVG/PCA/t-test）、EMT 差异表达
+scvelo==0.3.4             # 仅 figures/fig3/fig3a_umap.py（速度场投到 UMAP）
+umap-learn==0.5.12        # scanpy/scvelo 依赖
+geomloss==0.3.1           # Sinkhorn divergence（训练损失）
+POT==0.9.6.post1          # import 名 ot：OT 伪速度（方向监督的参照）
+openpyxl==3.1.5           # 读 HESTA 补充表 xlsx
+Pillow==12.1.1
+
+# ---- PyTorch ----
+# 开发环境：torch 2.5.1 + CUDA 12.1
+#   有 NVIDIA GPU:  pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+#   只用 CPU:       pip install torch==2.5.1
+# 出图脚本默认只读已存 CSV/权重，CPU 即可；重训（sim/、emt/、hesta/ 下的训练入口）建议 GPU。
+# 注：不需要 pykeops——geomloss 全程 backend='auto'→tensorized（纯 torch）。

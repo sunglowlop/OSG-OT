@@ -1,0 +1,97 @@
+organ,group,side,gene,source,t_AvsB,t_kind,mean_A,mean_B,in_model_geneset,note,rank,selected
+heart,heart_ventricular,A,NPPA,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development,29.813453674316406,A_vs_B,3.1696844,0.94880706,1,,1,1
+heart,heart_ventricular,A,NPPB,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development,28.950456619262695,A_vs_B,1.8531582,0.06740095,1,,2,1
+heart,heart_ventricular,A,MYH6,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,19.531763076782227,A_vs_B,1.9292085,0.7224959,1,,3,1
+heart,heart_ventricular,A,MYL4,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains,16.69413948059082,A_vs_B,3.5011168,2.9768884,1,,4,0
+heart,heart_ventricular,A,BMP10,2b row 23 Trabecular ventricular myocardium,7.173886775970459,A_vs_B,0.22902222,0.0,1,,5,0
+heart,heart_ventricular,A,GJA5,2b row 23 Trabecular ventricular myocardium,6.790560722351074,A_vs_B,0.34062877,0.08860754,1,,6,0
+heart,heart_ventricular,A,IRX3,2b row 23 Trabecular ventricular myocardium,5.75862979888916,A_vs_B,0.22249977,0.052741107,1,,7,0
+heart,heart_ventricular,A,TNNI1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,5.072770118713379,A_vs_B,3.3459551,3.179718,1,,8,0
+heart,heart_ventricular,A,NOG,2b row 23 Trabecular ventricular myocardium,3.9957728385925293,A_vs_B,0.08053954,0.008946318,1,,9,0
+heart,heart_ventricular,A,S1PR1,2b row 23 Trabecular ventricular myocardium,3.310331344604492,A_vs_B,0.16270266,0.07347737,1,,10,0
+heart,heart_ventricular,A,ETS1,2b row 23 Trabecular ventricular myocardium,0.003600051626563072,A_vs_B,0.16893466,0.16883627,1,,11,0
+heart,heart_ventricular,A,CDKN1C,2b row 23 Trabecular ventricular myocardium,-1.0,A_vs_B,0.0,0.00081367185,1,,12,0
+heart,heart_ventricular,A,ENG,2b row 23 Trabecular ventricular myocardium,-1.8978530168533325,A_vs_B,0.27495676,0.34248224,1,,13,0
+heart,heart_ventricular,A,NOTCH1,2b row 23 Trabecular ventricular myocardium,-3.1399714946746826,A_vs_B,0.06522802,0.12786366,1,,14,0
+heart,heart_ventricular,A,MYL7,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,-26.911348342895508,A_vs_B,4.3763366,5.0082254,1,,15,0
+heart,heart_ventricular,B,MYH7,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,41.33338928222656,A_vs_B,3.0116725,4.4280477,1,,1,1
+heart,heart_ventricular,B,MYL2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,23.032527923583984,A_vs_B,1.4856397,3.0104454,1,,2,1
+heart,heart_ventricular,B,FGF12,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,15.935684204101562,A_vs_B,0.61677045,1.5398496,1,,3,1
+heart,heart_ventricular,B,TNNI3,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,13.558910369873047,A_vs_B,1.3549479,2.0977244,1,,4,0
+heart,heart_ventricular,B,TTN,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,13.0185546875,A_vs_B,3.4106069,3.9232488,1,,5,0
+heart,heart_ventricular,B,NAV1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,12.635584831237793,A_vs_B,0.6028812,1.2450024,1,,6,0
+heart,heart_ventricular,B,SLC8A1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,12.605683326721191,A_vs_B,2.473329,3.2923455,1,,7,0
+heart,heart_ventricular,B,PLN,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,8.290027618408203,A_vs_B,0.99028546,1.4931457,1,,8,0
+heart,heart_ventricular,B,RYR2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,5.604397773742676,A_vs_B,1.5255964,1.899396,1,,9,0
+heart,heart_ventricular,B,TNNT2,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,5.355062007904053,A_vs_B,3.4213815,3.574218,1,,10,0
+heart,heart_ventricular,B,SORBS2,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,3.942213535308838,A_vs_B,1.9384211,2.1587749,1,,11,0
+heart,heart_ventricular,B,TBX20,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,2.033860206604004,A_vs_B,0.3240796,0.40770146,1,,12,0
+heart,heart_ventricular,B,ERBB4,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,2.029132127761841,A_vs_B,1.5778964,1.7297406,1,,13,0
+heart,heart_ventricular,B,HEY2,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium,-2.996655225753784,A_vs_B,0.34096822,0.22996493,1,,14,0
+heart,heart_ventricular,B,MYL3,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains,-8.970529556274414,A_vs_B,3.764405,3.5285912,1,,15,0
+heart,heart_ventricular,B,ATP2A2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,-10.095539093017578,A_vs_B,1.6067476,1.038941,1,,16,0
+heart,heart_atrial,A,MYL3,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains,17.284875869750977,A_vs_B,2.640492,1.3515166,1,,1,1
+heart,heart_atrial,A,NPPB,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development,11.229891777038574,A_vs_B,1.1317114,0.30186644,1,,2,1
+heart,heart_atrial,A,TNNI1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,5.30759334564209,A_vs_B,2.677065,2.3341238,1,,3,1
+heart,heart_atrial,A,MYL4,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains,4.857765197753906,A_vs_B,2.7240953,2.3875659,1,,4,0
+heart,heart_atrial,A,MYL2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,-4.117232322692871,A_vs_B,0.19732192,0.37324786,1,,5,0
+heart,heart_atrial,A,ATP2A2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,-4.386085033416748,A_vs_B,1.2968823,1.6363795,1,,6,0
+heart,heart_atrial,A,TNNI3,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,-8.407482147216797,A_vs_B,0.6807773,1.2587595,1,,7,0
+heart,heart_atrial,A,RYR2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,-8.418817520141602,A_vs_B,0.7664116,1.401319,1,,8,0
+heart,heart_atrial,A,NPPA,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development,-9.409164428710938,A_vs_B,2.7391965,3.637667,1,,9,0
+heart,heart_atrial,A,MYL7,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,-9.948074340820312,A_vs_B,4.5880384,5.11186,1,,10,0
+heart,heart_atrial,A,EPHA4,2b row 1 Atrial myocardium,-10.196688652038574,A_vs_B,0.15684617,0.6314779,1,,11,0
+heart,heart_atrial,A,MYH6,2b row 1 Atrial myocardium,-20.80829620361328,A_vs_B,2.6735654,4.326991,1,,12,0
+heart,heart_atrial,A,PAM,2b row 1 Atrial myocardium,-23.875030517578125,A_vs_B,0.79690963,2.517758,1,,13,0
+heart,heart_atrial,B,PAM,2b row 1 Atrial myocardium,23.875030517578125,A_vs_B,0.79690963,2.517758,1,,1,1
+heart,heart_atrial,B,MYH6,2b row 1 Atrial myocardium,20.80829620361328,A_vs_B,2.6735654,4.326991,1,,2,1
+heart,heart_atrial,B,EPHA4,2b row 1 Atrial myocardium,10.196688652038574,A_vs_B,0.15684617,0.6314779,1,,3,1
+heart,heart_atrial,B,MYL7,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,9.948074340820312,A_vs_B,4.5880384,5.11186,1,,4,0
+heart,heart_atrial,B,NPPA,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development,9.409164428710938,A_vs_B,2.7391965,3.637667,1,,5,0
+heart,heart_atrial,B,RYR2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,8.418817520141602,A_vs_B,0.7664116,1.401319,1,,6,0
+heart,heart_atrial,B,TNNI3,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,8.407482147216797,A_vs_B,0.6807773,1.2587595,1,,7,0
+heart,heart_atrial,B,ATP2A2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,4.386085033416748,A_vs_B,1.2968823,1.6363795,1,,8,0
+heart,heart_atrial,B,MYL2,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type,4.117232322692871,A_vs_B,0.19732192,0.37324786,1,,9,0
+heart,heart_atrial,B,MYL4,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains,-4.857765197753906,A_vs_B,2.7240953,2.3875659,1,,10,0
+heart,heart_atrial,B,TNNI1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type,-5.30759334564209,A_vs_B,2.677065,2.3341238,1,,11,0
+heart,heart_atrial,B,NPPB,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development,-11.229891777038574,A_vs_B,1.1317114,0.30186644,1,,12,0
+heart,heart_atrial,B,MYL3,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains,-17.284875869750977,A_vs_B,2.640492,1.3515166,1,,13,0
+liver,liver_hepatoblast,A,SPINK1,pool Hepatoblasts,192.21630859375,A_vs_B,3.94634,1.2193029,1,,1,1
+liver,liver_hepatoblast,A,AFP,pool Hepatoblasts,89.49978637695312,A_vs_B,5.890318,5.283217,1,,2,1
+liver,liver_hepatoblast,A,DLK1,pool Hepatoblasts,30.385358810424805,A_vs_B,2.4848907,2.001285,1,,3,1
+liver,liver_hepatoblast,A,HNF4A,pool Hepatoblasts,15.069463729858398,A_vs_B,0.29700297,0.1270902,1,,4,0
+liver,liver_hepatoblast,A,TBX3,pool Hepatoblasts,11.635771751403809,A_vs_B,0.08788161,0.017041357,1,,5,0
+liver,liver_hepatoblast,A,PROX1,pool Hepatoblasts,7.747027397155762,A_vs_B,0.09638947,0.04192643,1,,6,0
+liver,liver_hepatoblast,B,ALB,pool Hepatocytes & Erythrocytes,136.9159393310547,A_vs_B,4.335619,5.87607,1,,1,1
+liver,liver_hepatoblast,B,APOC3,pool Hepatocytes & Erythrocytes,70.43998718261719,A_vs_B,2.310541,3.352696,1,,2,1
+liver,liver_hepatoblast,B,APOA1,pool Hepatocytes & Erythrocytes,64.77289581298828,A_vs_B,4.059129,4.6153827,1,,3,1
+liver,liver_hepatoblast,B,CYP3A7,pool Hepatocytes & Erythrocytes,58.55463790893555,A_vs_B,0.25028422,1.1173791,1,,4,0
+liver,liver_hepatoblast,B,GSTA1,pool Hepatocytes & Erythrocytes,35.03147506713867,A_vs_B,1.1605618,1.8480798,1,,5,0
+liver,liver_hepatoblast,B,TTR,pool Hepatocytes & Erythrocytes,-11.810233116149902,A_vs_B,3.7796178,3.6331296,1,,6,0
+liver,liver_hepatoblast,B,AHSG,pool Hepatocytes & Erythrocytes,-11.996881484985352,A_vs_B,4.0038176,3.8967187,1,,7,0
+liver,liver_hepatoblast,B,ASGR1,pool Hepatocytes & Erythrocytes,-22.11183738708496,A_vs_B,0.746135,0.3779651,1,,8,0
+liver,liver_hepatoblast,B,FGB,pool Hepatocytes & Erythrocytes,-31.90620994567871,A_vs_B,3.2741241,2.8355541,1,,9,0
+liver,liver_hepatoblast,B,SERPINA1,pool Hepatocytes & Erythrocytes,-79.34698486328125,A_vs_B,2.5106914,1.1838828,1,,10,0
+liver,liver_hepatoblast,B,AFP,pool Hepatocytes & Erythrocytes,-89.49978637695312,A_vs_B,5.890318,5.283217,1,,11,0
+liver,liver_hepatocyte,A,SERPINA1,pool Hepatocytes & Erythrocytes,60.2876091003418,A_vs_B,2.5812118,0.8924334,1,,1,1
+liver,liver_hepatocyte,A,AFP,pool Hepatocytes & Erythrocytes,37.555049896240234,A_vs_B,5.368734,4.9746146,1,,2,1
+liver,liver_hepatocyte,A,FGB,pool Hepatocytes & Erythrocytes,7.282046318054199,A_vs_B,2.6784863,2.469356,1,,3,1
+liver,liver_hepatocyte,A,AHSG,pool Hepatocytes & Erythrocytes,0.8505121469497681,A_vs_B,3.6025329,3.5870967,1,,4,0
+liver,liver_hepatocyte,A,ASGR1,pool Hepatocytes & Erythrocytes,-0.2575734853744507,A_vs_B,0.29457912,0.29951322,1,,5,0
+liver,liver_hepatocyte,A,APOA1,pool Hepatocytes & Erythrocytes,-7.537849426269531,A_vs_B,4.2042713,4.319898,1,,6,0
+liver,liver_hepatocyte,A,ALB,pool Hepatocytes & Erythrocytes,-7.803277492523193,A_vs_B,5.564852,5.640587,1,,7,0
+liver,liver_hepatocyte,A,CYP3A7,pool Hepatocytes & Erythrocytes,-8.352113723754883,A_vs_B,0.71149117,0.943881,1,,8,0
+liver,liver_hepatocyte,A,TTR,pool Hepatocytes & Erythrocytes,-11.622138977050781,A_vs_B,2.9576368,3.2561176,1,,9,0
+liver,liver_hepatocyte,A,GSTA1,pool Hepatocytes & Erythrocytes,-22.53385353088379,A_vs_B,0.817037,1.4663867,1,,10,0
+liver,liver_hepatocyte,A,APOC3,pool Hepatocytes & Erythrocytes,-28.332168579101562,A_vs_B,2.3235183,3.1674366,1,,11,0
+liver,liver_hepatocyte,B,APOC3,pool Hepatocytes & Erythrocytes,28.332168579101562,A_vs_B,2.3235183,3.1674366,1,,1,1
+liver,liver_hepatocyte,B,GSTA1,pool Hepatocytes & Erythrocytes,22.53385353088379,A_vs_B,0.817037,1.4663867,1,,2,1
+liver,liver_hepatocyte,B,TTR,pool Hepatocytes & Erythrocytes,11.622138977050781,A_vs_B,2.9576368,3.2561176,1,,3,1
+liver,liver_hepatocyte,B,CYP3A7,pool Hepatocytes & Erythrocytes,8.352113723754883,A_vs_B,0.71149117,0.943881,1,,4,0
+liver,liver_hepatocyte,B,ALB,pool Hepatocytes & Erythrocytes,7.803277492523193,A_vs_B,5.564852,5.640587,1,,5,0
+liver,liver_hepatocyte,B,APOA1,pool Hepatocytes & Erythrocytes,7.537849426269531,A_vs_B,4.2042713,4.319898,1,,6,0
+liver,liver_hepatocyte,B,ASGR1,pool Hepatocytes & Erythrocytes,0.2575734853744507,A_vs_B,0.29457912,0.29951322,1,,7,0
+liver,liver_hepatocyte,B,AHSG,pool Hepatocytes & Erythrocytes,-0.8505121469497681,A_vs_B,3.6025329,3.5870967,1,,8,0
+liver,liver_hepatocyte,B,FGB,pool Hepatocytes & Erythrocytes,-7.282046318054199,A_vs_B,2.6784863,2.469356,1,,9,0
+liver,liver_hepatocyte,B,AFP,pool Hepatocytes & Erythrocytes,-37.555049896240234,A_vs_B,5.368734,4.9746146,1,,10,0
+liver,liver_hepatocyte,B,SERPINA1,pool Hepatocytes & Erythrocytes,-60.2876091003418,A_vs_B,2.5812118,0.8924334,1,,11,0

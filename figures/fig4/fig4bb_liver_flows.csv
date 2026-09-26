@@ -1,0 +1,35 @@
+k,src,dst,src_mass,dst_mass
+0,Hepatoblasts,Hepatoblasts,0.20819026384243777,1.0007115753489877
+0,Hepatoblasts,Cholangiocytes,0.004741731698253437,0.024505695419921265
+0,Cholangiocytes,Hepatoblasts,0.38489780750650315,1.9482018013812537
+0,Cholangiocytes,Cholangiocytes,0.40217019695280565,2.0923316059332624
+1,Hepatoblasts,Hepatoblasts,2.5234992736131807,5.050831885995791
+1,Hepatoblasts,Hepatocytes & Erythrocytes,0.3848291852885478,0.767750251811061
+1,Hepatoblasts,Cholangiocytes,0.03954322583523478,0.07911175616729482
+1,Hepatoblasts,Hepatic stellate cells,0.0010416919932784306,0.0020877306676674885
+1,Cholangiocytes,Hepatoblasts,1.8569007159666966,3.7517271697715215
+1,Cholangiocytes,Hepatocytes & Erythrocytes,0.17505142492548373,0.35348356748909393
+1,Cholangiocytes,Cholangiocytes,0.08200439739297459,0.16434180726251502
+1,Cholangiocytes,Hepatic stellate cells,0.0028807630680293198,0.0057886518420367985
+2,Hepatoblasts,Hepatoblasts,7.959797419566324,13.009811059245454
+2,Hepatoblasts,Hepatocytes & Erythrocytes,0.8427616362009882,1.3939398549744397
+2,Hepatocytes & Erythrocytes,Hepatoblasts,0.9086206566124031,1.4887332790253482
+2,Hepatocytes & Erythrocytes,Hepatocytes & Erythrocytes,0.21261316268775177,0.35191427915148166
+2,Cholangiocytes,Hepatoblasts,0.23070415427812216,0.37518608841304346
+2,Cholangiocytes,Hepatocytes & Erythrocytes,0.012749409151687666,0.020843765124185107
+2,Hepatic stellate cells,Hepatoblasts,0.007043864902855528,0.011543312541467232
+2,Hepatic stellate cells,Hepatocytes & Erythrocytes,0.0008325176068487586,0.0013749795894982858
+3,Hepatoblasts,Hepatoblasts,4.96321168072442,7.544915619244666
+3,Hepatoblasts,Hepatocytes & Erythrocytes,9.90557529126143,15.121224955281862
+3,Hepatoblasts,Hepatic stellate cells,0.01648676723946174,0.02509290328833199
+3,Hepatocytes & Erythrocytes,Hepatoblasts,0.4782710328846187,0.7388061066757717
+3,Hepatocytes & Erythrocytes,Hepatocytes & Erythrocytes,1.2896540569783708,2.000512249237317
+3,Hepatocytes & Erythrocytes,Hepatic stellate cells,0.0001477889766154433,0.00023186557443923524
+4,Hepatoblasts,Hepatoblasts,2.866567390704801,6.791662000723962
+4,Hepatoblasts,Hepatocytes & Erythrocytes,5.3943102359443404,12.917392174406212
+4,Hepatoblasts,Hepatic stellate cells,0.022844099271295545,0.048255576940584854
+4,Hepatocytes & Erythrocytes,Hepatoblasts,5.59484029766721,13.450479076282667
+4,Hepatocytes & Erythrocytes,Hepatocytes & Erythrocytes,11.494296870675118,27.90524583113083
+4,Hepatocytes & Erythrocytes,Hepatic stellate cells,0.03260003617685045,0.0695564524462395
+4,Hepatic stellate cells,Hepatoblasts,0.008149298644515614,0.01914592598193147
+4,Hepatic stellate cells,Hepatocytes & Erythrocytes,0.01717547021825561,0.04026583649050415

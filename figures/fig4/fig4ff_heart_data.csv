@@ -1,0 +1,67 @@
+tau_days,celltype,frac
+35.0,Ventricular myocardium,0.34896
+35.0,Atrial myocardium,0.2512
+35.0,Endocardium,0.10736
+35.0,Epicardium,0.05264
+35.0,Outflow & cushions,0.23072
+35.0,Vessels & mesenchyme,0.00912
+37.75,Ventricular myocardium,0.4344
+37.75,Atrial myocardium,0.2168
+37.75,Endocardium,0.10056
+37.75,Epicardium,0.06864
+37.75,Outflow & cushions,0.16824
+37.75,Vessels & mesenchyme,0.01136
+40.5,Ventricular myocardium,0.57528
+40.5,Atrial myocardium,0.1592
+40.5,Endocardium,0.08792
+40.5,Epicardium,0.07752
+40.5,Outflow & cushions,0.07608
+40.5,Vessels & mesenchyme,0.024
+42.0,Ventricular myocardium,0.652
+42.0,Atrial myocardium,0.13152
+42.0,Endocardium,0.07568
+42.0,Epicardium,0.06864
+42.0,Outflow & cushions,0.04096
+42.0,Vessels & mesenchyme,0.0312
+43.5,Ventricular myocardium,0.70888
+43.5,Atrial myocardium,0.11032
+43.5,Endocardium,0.0572
+43.5,Epicardium,0.06256
+43.5,Outflow & cushions,0.01944
+43.5,Vessels & mesenchyme,0.0416
+44.75,Ventricular myocardium,0.7472
+44.75,Atrial myocardium,0.09304
+44.75,Endocardium,0.04632
+44.75,Epicardium,0.05608
+44.75,Outflow & cushions,0.00904
+44.75,Vessels & mesenchyme,0.04832
+46.0,Ventricular myocardium,0.77528
+46.0,Atrial myocardium,0.07928
+46.0,Endocardium,0.0392
+46.0,Epicardium,0.04816
+46.0,Outflow & cushions,0.00408
+46.0,Vessels & mesenchyme,0.054
+47.25,Ventricular myocardium,0.79784
+47.25,Atrial myocardium,0.06528
+47.25,Endocardium,0.03368
+47.25,Epicardium,0.04304
+47.25,Outflow & cushions,0.00176
+47.25,Vessels & mesenchyme,0.0584
+48.5,Ventricular myocardium,0.81808
+48.5,Atrial myocardium,0.0524
+48.5,Endocardium,0.02848
+48.5,Epicardium,0.03864
+48.5,Outflow & cushions,0.00064
+48.5,Vessels & mesenchyme,0.06176
+52.0,Ventricular myocardium,0.866
+52.0,Atrial myocardium,0.01624
+52.0,Endocardium,0.01256
+52.0,Epicardium,0.04896
+52.0,Outflow & cushions,0.0
+52.0,Vessels & mesenchyme,0.05624
+55.5,Ventricular myocardium,0.8656
+55.5,Atrial myocardium,0.00336
+55.5,Endocardium,0.0028
+55.5,Epicardium,0.07448
+55.5,Outflow & cushions,0.0
+55.5,Vessels & mesenchyme,0.05376

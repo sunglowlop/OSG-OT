@@ -1,0 +1,211 @@
+group,block,gene,column,own,mean_expr,frac_expr,mean_z,t,rank,used_in_h,source
+liver_hepatoblast,early hepatoblast,SPINK1,"Hepatoblasts
+CS17",1,3.94634,1.0,1.7808645,192.21630859375,1,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,SPINK1,"Hepatoblasts
+CS23",1,1.2193029,0.5841410720541866,-0.18791606,192.21630859375,1,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,SPINK1,"Hepatocytes
+& Erythrocytes
+CS18",0,2.413465,0.8330275229357799,0.67420745,192.21630859375,1,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,SPINK1,"Hepatocytes
+& Erythrocytes
+CS23",0,0.89376813,0.46411581505184984,-0.42293543,192.21630859375,1,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,AFP,"Hepatoblasts
+CS17",1,5.890318,1.0,0.98913026,89.49978637695312,2,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,AFP,"Hepatoblasts
+CS23",1,5.283217,1.0,0.12757845,89.49978637695312,2,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,AFP,"Hepatocytes
+& Erythrocytes
+CS18",0,5.368734,1.0,0.2489374,89.49978637695312,2,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,AFP,"Hepatocytes
+& Erythrocytes
+CS23",0,4.9746146,0.9999315513877957,-0.31036747,89.49978637695312,2,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,DLK1,"Hepatoblasts
+CS17",1,2.4848907,0.9730195177956372,0.62267244,30.385358810424805,3,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,DLK1,"Hepatoblasts
+CS23",1,2.001285,0.8593950718206236,0.17036483,30.385358810424805,3,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,DLK1,"Hepatocytes
+& Erythrocytes
+CS18",0,1.6864066,0.6807339449541284,-0.124135524,30.385358810424805,3,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,DLK1,"Hepatocytes
+& Erythrocytes
+CS23",0,1.7310984,0.7876724049419898,-0.08233613,30.385358810424805,3,1,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,HNF4A,"Hepatoblasts
+CS17",1,0.29700297,0.20866819747416762,0.35578948,15.069463729858398,4,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,HNF4A,"Hepatoblasts
+CS23",1,0.1270902,0.07859395071820624,-0.011891591,15.069463729858398,4,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,HNF4A,"Hepatocytes
+& Erythrocytes
+CS18",0,0.10293616,0.047706422018348627,-0.06415949,15.069463729858398,4,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,HNF4A,"Hepatocytes
+& Erythrocytes
+CS23",0,0.100086264,0.06300694753413874,-0.07032647,15.069463729858398,4,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,TBX3,"Hepatoblasts
+CS17",1,0.08788162,0.06458094144661308,0.16909732,11.635771751403809,5,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,TBX3,"Hepatoblasts
+CS23",1,0.017041357,0.011327805675580989,-0.09735604,11.635771751403809,5,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,TBX3,"Hepatocytes
+& Erythrocytes
+CS18",0,0.04589785,0.023241590214067277,0.011182637,11.635771751403809,5,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,TBX3,"Hepatocytes
+& Erythrocytes
+CS23",0,0.014679314,0.009617030014716452,-0.106240466,11.635771751403809,5,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,PROX1,"Hepatoblasts
+CS17",1,0.09638947,0.06515499425947187,0.16523314,7.747027397155762,6,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,PROX1,"Hepatoblasts
+CS23",1,0.04192643,0.02592549340184515,-0.022989249,7.747027397155762,6,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,PROX1,"Hepatocytes
+& Erythrocytes
+CS18",0,0.05207638,0.024464831804281346,0.01208862,7.747027397155762,6,0,pool Hepatoblasts
+liver_hepatoblast,early hepatoblast,PROX1,"Hepatocytes
+& Erythrocytes
+CS23",0,0.042887926,0.026250042780382628,-0.019666353,7.747027397155762,6,0,pool Hepatoblasts
+liver_hepatoblast,late hepatoblast,ALB,"Hepatoblasts
+CS17",1,4.335619,1.0,-1.5033487,136.9159393310547,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,ALB,"Hepatoblasts
+CS23",1,5.87607,1.0,0.45040664,136.9159393310547,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,ALB,"Hepatocytes
+& Erythrocytes
+CS18",0,5.564852,1.0,0.05568808,136.9159393310547,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,ALB,"Hepatocytes
+& Erythrocytes
+CS23",0,5.640587,1.0,0.15174344,136.9159393310547,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOC3,"Hepatoblasts
+CS17",1,2.310541,0.9506314580941446,-0.79703605,70.43998718261719,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOC3,"Hepatoblasts
+CS23",1,3.352696,0.9913581688660517,0.35584232,70.43998718261719,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOC3,"Hepatocytes
+& Erythrocytes
+CS18",0,2.3235183,0.8348623853211009,-0.7826799,70.43998718261719,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOC3,"Hepatocytes
+& Erythrocytes
+CS23",0,3.1674366,0.9814846503987131,0.15090011,70.43998718261719,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOA1,"Hepatoblasts
+CS17",1,4.059129,1.0,-0.36237442,64.77289581298828,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOA1,"Hepatoblasts
+CS23",1,4.6153827,0.9998832184981898,0.42609832,64.77289581298828,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOA1,"Hepatocytes
+& Erythrocytes
+CS18",0,4.2042713,0.9975535168195718,-0.15663947,64.77289581298828,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,APOA1,"Hepatocytes
+& Erythrocytes
+CS23",0,4.319898,0.9990759437352408,0.0072579947,64.77289581298828,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,CYP3A7,"Hepatoblasts
+CS17",1,0.25028425,0.17451205510907003,-0.59334946,58.55463790893555,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,CYP3A7,"Hepatoblasts
+CS23",1,1.1173791,0.5725797033749854,0.2580928,58.55463790893555,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,CYP3A7,"Hepatocytes
+& Erythrocytes
+CS18",0,0.71149117,0.3125382262996942,-0.14046812,58.55463790893555,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,CYP3A7,"Hepatocytes
+& Erythrocytes
+CS23",0,0.943881,0.5031315240083507,0.087726615,58.55463790893555,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,GSTA1,"Hepatoblasts
+CS17",1,1.1605618,0.654707233065442,-0.04273769,35.03147506713867,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,GSTA1,"Hepatoblasts
+CS23",1,1.8480798,0.8074273035151232,0.56913495,35.03147506713867,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,GSTA1,"Hepatocytes
+& Erythrocytes
+CS18",0,0.817037,0.3602446483180428,-0.3484655,35.03147506713867,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatoblast,late hepatoblast,GSTA1,"Hepatocytes
+& Erythrocytes
+CS23",0,1.4663867,0.6966357507101544,0.22943829,35.03147506713867,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,SERPINA1,"Hepatoblasts
+CS17",0,2.5106914,0.970723306544202,0.9928304,60.2876091003418,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,SERPINA1,"Hepatoblasts
+CS23",0,1.1838828,0.633072521312624,-0.10889971,60.2876091003418,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,SERPINA1,"Hepatocytes
+& Erythrocytes
+CS18",1,2.5812118,0.8874617737003058,1.0513878,60.2876091003418,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,SERPINA1,"Hepatocytes
+& Erythrocytes
+CS23",1,0.8924334,0.5046031691707451,-0.35090804,60.2876091003418,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AFP,"Hepatoblasts
+CS17",0,5.890318,1.0,0.98913026,37.55504989624024,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AFP,"Hepatoblasts
+CS23",0,5.283217,1.0,0.12757845,37.55504989624024,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AFP,"Hepatocytes
+& Erythrocytes
+CS18",1,5.368734,1.0,0.2489374,37.55504989624024,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AFP,"Hepatocytes
+& Erythrocytes
+CS23",1,4.9746146,0.9999315513877957,-0.31036747,37.55504989624024,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,FGB,"Hepatoblasts
+CS17",0,3.2741241,0.9956946039035591,0.5959934,7.282046318054199,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,FGB,"Hepatoblasts
+CS23",0,2.8355541,0.9643816419479154,0.18329723,7.282046318054199,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,FGB,"Hepatocytes
+& Erythrocytes
+CS18",1,2.6784863,0.8899082568807339,0.035495643,7.282046318054199,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,FGB,"Hepatocytes
+& Erythrocytes
+CS23",1,2.469356,0.9160477771313187,-0.16129671,7.282046318054199,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AHSG,"Hepatoblasts
+CS17",0,4.0038176,1.0,0.41274783,0.8505121469497681,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AHSG,"Hepatoblasts
+CS23",0,3.8967183,0.998948966483709,0.27824715,0.8505121469497681,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AHSG,"Hepatocytes
+& Erythrocytes
+CS18",1,3.6025329,0.9896024464831804,-0.09120611,0.8505121469497681,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,early hepatocyte,AHSG,"Hepatocytes
+& Erythrocytes
+CS23",1,3.5870967,0.9939422978199117,-0.11059197,0.8505121469497681,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOC3,"Hepatoblasts
+CS17",0,2.310541,0.9506314580941446,-0.79703605,28.33216857910156,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOC3,"Hepatoblasts
+CS23",0,3.352696,0.9913581688660517,0.35584232,28.33216857910156,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOC3,"Hepatocytes
+& Erythrocytes
+CS18",1,2.3235183,0.8348623853211009,-0.7826799,28.33216857910156,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOC3,"Hepatocytes
+& Erythrocytes
+CS23",1,3.1674366,0.9814846503987131,0.15090011,28.33216857910156,1,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,GSTA1,"Hepatoblasts
+CS17",0,1.1605618,0.654707233065442,-0.04273769,22.53385353088379,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,GSTA1,"Hepatoblasts
+CS23",0,1.8480798,0.8074273035151232,0.56913495,22.53385353088379,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,GSTA1,"Hepatocytes
+& Erythrocytes
+CS18",1,0.817037,0.3602446483180428,-0.3484655,22.53385353088379,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,GSTA1,"Hepatocytes
+& Erythrocytes
+CS23",1,1.4663867,0.6966357507101544,0.22943829,22.53385353088379,2,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,TTR,"Hepatoblasts
+CS17",0,3.7796178,0.9991389207807119,0.6884313,11.62213897705078,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,TTR,"Hepatoblasts
+CS23",0,3.6331296,0.9960294289384561,0.5316981,11.62213897705078,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,TTR,"Hepatocytes
+& Erythrocytes
+CS18",1,2.9576368,0.9370030581039756,-0.19103684,11.62213897705078,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,TTR,"Hepatocytes
+& Erythrocytes
+CS23",1,3.2561176,0.9796365378691947,0.12831853,11.62213897705078,3,1,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,CYP3A7,"Hepatoblasts
+CS17",0,0.25028425,0.17451205510907003,-0.59334946,8.352113723754883,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,CYP3A7,"Hepatoblasts
+CS23",0,1.1173791,0.5725797033749854,0.2580928,8.352113723754883,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,CYP3A7,"Hepatocytes
+& Erythrocytes
+CS18",1,0.71149117,0.3125382262996942,-0.14046812,8.352113723754883,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,CYP3A7,"Hepatocytes
+& Erythrocytes
+CS23",1,0.943881,0.5031315240083507,0.087726615,8.352113723754883,4,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,ALB,"Hepatoblasts
+CS17",0,4.335619,1.0,-1.5033487,7.803277492523193,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,ALB,"Hepatoblasts
+CS23",0,5.87607,1.0,0.45040664,7.803277492523193,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,ALB,"Hepatocytes
+& Erythrocytes
+CS18",1,5.564852,1.0,0.05568808,7.803277492523193,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,ALB,"Hepatocytes
+& Erythrocytes
+CS23",1,5.640587,1.0,0.15174344,7.803277492523193,5,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOA1,"Hepatoblasts
+CS17",0,4.059129,1.0,-0.36237442,7.537849426269531,6,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOA1,"Hepatoblasts
+CS23",0,4.6153827,0.9998832184981898,0.42609832,7.537849426269531,6,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOA1,"Hepatocytes
+& Erythrocytes
+CS18",1,4.2042713,0.9975535168195718,-0.15663947,7.537849426269531,6,0,pool Hepatocytes & Erythrocytes
+liver_hepatocyte,late hepatocyte,APOA1,"Hepatocytes
+& Erythrocytes
+CS23",1,4.319898,0.9990759437352408,0.0072579947,7.537849426269531,6,0,pool Hepatocytes & Erythrocytes

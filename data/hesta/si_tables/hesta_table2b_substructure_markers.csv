@@ -1,0 +1,275 @@
+Organ,Substructure,Genes,Ref
+Brain & Spinal Cord,Pall VZ,"FOXG1, EMX2, SOX2",PMID: 37824650
+Brain & Spinal Cord,Pall,"FOXG1, EMX2, STMN2",PMID: 37824650
+Brain & Spinal Cord,SPall VZ,"NKX2-1, SOX2",PMID: 37824650
+Brain & Spinal Cord,SPall,"NKX2-1, STMN2",PMID: 37824650
+Brain & Spinal Cord,Mb VZ,"SOX2, TCF7L2","PMID: 34503558, PMID: 37824650"
+Brain & Spinal Cord,Mb,TCF7L2,"PMID: 34503558, PMID: 37824650"
+Brain & Spinal Cord,Hb VZ,"EN2, SOX2",PMID: 37824650
+Brain & Spinal Cord,Hb,EN2,PMID: 37824650
+Brain & Spinal Cord,Cere,SKOR2,PMID: 37824650
+Brain & Spinal Cord,Hy,NKX2-1,PMID: 37824650
+Brain & Spinal Cord,Die,BARHL1,PMID: 37824650
+Brain & Spinal Cord,Or,SIX6,PMID: 37824650
+Brain & Spinal Cord,SpC,"HOXA4, HOXA5, HOXB4, HOXB5",PMID: 37824650
+Ganglion,Neuroblasts,"NHLH1, EOMES","PMID: 35512705, PMID: 37824650"
+Ganglion,Peripheral progenitors,"SOX10, CDH19, MPZ","PMID: 34351410, PMID: 37542466, PMID: 29520852"
+Ganglion,Peripheral neuroblasts,"SIX1, PRDM12, PPP1R1C, MREG, NHLH1","PMID: 35512705, PMID: 34351410, PMID: 35512705"
+Ganglion,Peripheral neurons,"SIX1, PRDM12, PPP1R1C, MREG","PMID: 35512705, PMID: 34351410"
+Ganglion,Cholinergic neurons,"SLC5A7, SLC18A3","PMID: 35232764, PMID: 37624150"
+Ganglion,Dopaminergic neurons,"DBH, SLC6A3, TH","PMID: 26834578, PMID: 34119632, PMID: 27343168"
+Ganglion,GABA neurons,"GAD1, GAD2, SLC32A1","PMID: 32923614, PMID: 36862688, PMID: 37035505"
+Ganglion,Fibroblasts,"COL2A1, COL1A1",PMID: 33406409
+Ganglion,Erythrocytes,"HBG1, HBG2",PMID: 39237503
+Neural Crest,Neural progenitor cells,PAX6,PMID: 34605607
+Neural Crest,Premigratory NC,"OLIG3, ZIC3, BMP6",PMID: 31171666
+Neural Crest,Delaminating NC,"CDH11, PAK3, SOX9, HAPLN1",PMID: 31171666
+Neural Crest,Pre-EMT NC,"ZIC1, MSX1, ZIC3, WNT3A",PMID: 31171666
+Neural Crest,Glia,"PLP1, NKAIN4, MSTN, SOX2, NES",PMID: 31171666
+Neural Crest,Sensory neurons,"NEUROG2, NEUROG4, NEUROG1",PMID: 31171666
+Optic Nerve,Retinal progenitor cells,"CCND1, HES1",PMID: 37017569
+Optic Nerve,Neurogenic retinal progenitor cells,"ATOH7, HES6",PMID: 37017569
+Optic Nerve,Neuronal cells,RBFOX3,PMID: 39540862
+Optic Nerve,Fibroblasts,"COL1A2, DCN, COL1A1, COL3A1",PMID: 37566633
+Optic Nerve,Erythrocytes,"HBZ, HBA1, HBG1, HBA2, HBG2, HBE1",PMID: 33352111
+Meninges,Meningeal proliferative cells,CENPF,PMID: 32634398
+Meninges,Meninges cells,PTGDS,PMID: 32634398
+Meninges,Fibroblasts,"COL1A2, DCN, COL1A1, COL3A1",PMID: 37566633
+Meninges,Choroid plexus epithelial cells,TTR,PMID: 38056463
+Meninges,Neuron,RBFOX3,PMID: 39540862
+Meninges,Floor plate,FOXA2,PMID: 28729666
+Branchial Arch,Ectomesenchyme,"DLX2, FLI1",PMID: 22589745
+Branchial Arch,Fibroblasts,"COL1A1, COL1A2",PMID: 32769974
+Branchial Arch,Keratinocytes,EPCAM,PMID: 39415002
+Branchial Arch,Adipocyte,DKK2,PMID: 39415002
+Jaw and Tooth,Undifferentiated palatal mesenchymal cells,MSX1,PMID: 36841530
+Jaw and Tooth,Primitive palatal mesenchyme,MEST,PMID: 36841531
+Jaw and Tooth,Extracellular matrix progenitor cells,"DCN, LUM",PMID: 36841532
+Jaw and Tooth,Chondrogenic cells,SOX9,PMID: 36841529
+Surface Ectoderm,Myogenic progenitors,PAX3,PMID: 32396864
+Surface Ectoderm,Mural cells,TAGLN3,PMID: 32769974
+Surface Ectoderm,Myocyte,"MYH3, MYL3, MYOG",PMID: 32396864
+Surface Ectoderm,Keratinocytes,EPCAM,PMID: 39415002
+Surface Ectoderm,Fibroblasts,"COL1A1, COL1A2",PMID: 32769974
+Epidermis,Basal stem cells,KRT15,PMID: 37195865
+Epidermis,Keratinocytes,"KRT10, KRT19, KRT5, KRT4","PMID: 34039601, PMID: 35512705"
+Epidermis,Mitotic keratinocytes,CCND1,PMID: 37239891
+Epidermis,Erythrocytes,HBB,PMID: 37195865
+Eye,Retinal progenitor cells,"CCND1, HES1,SFRP2","PMID: 37017569, PMID: 40055379"
+Eye,Melanocytes,"PMEL, TYRP1",PMID: 37017569
+Eye,Neurogenic RPCs,"ATOH7, HES6",PMID: 37017569
+Eye,Retinal ganglion cells,"GAP43, SNCG, NEFL, EBF3","PMID: 37017569, PMID: 40055379"
+Eye,Lens cells,"CRYGC, LIM2",PMID: 37017569
+Eye,Chondrocytes,ACAN,PMID: 37289589
+Inner Ear,Pan supporting cells,GATA3,"PMID: 37339214, PMID: 38032795"
+Inner Ear,Hair cells,"OTOF, MYO7A","PMID: 37339214, PMID: 38032795"
+Inner Ear,Oitc epithelium,OC90,"PMID: 37339214, PMID: 38032795"
+Inner Ear,Chondrocytes,"SOX6, SOX9",PMID: 37289589
+Inner Ear,Inner border phalangeaL/Hensen cells,SLC1A3,"PMID: 37339214, PMID: 38032795"
+Inner Ear,Basal stria,CLDN11,"PMID: 37339214, PMID: 38032795"
+Inner Ear,Endothelial cells,"ESAM, VWF","PMID: 37339214, PMID: 38032795"
+Inner Ear,Erythrocytes,"HBZ, HBG, HBA2","PMID: 37339214, PMID: 38032795"
+Limb Ectoderm,Osteochondral progenitor cells,PRRX1,PMID: 38057666
+Limb Ectoderm,Myogenic progenitors,PAX3,PMID: 32396864
+Limb Bud,Proximal mesenchyme,WT1,PMID: 38057666
+Limb Bud,Distal mesenchyme,RDH10,PMID: 38057666
+Limb Bud,Mesenchyme cells,MSX1,PMID: 38057666
+Limb Bud,Smooth muscle and skeletal muscle,"ACTA2,NPY",PMID: 39415002;PMID: 38057666
+Limb Bud,Tendon progenitors,SCX,PMID: 38057666
+Limb Bud,Keratinocytes,EPCAM,PMID: 39415002
+Limb Bud,Osteochondral progenitor cells,PRRX1,PMID: 38057666
+Limb Bud,Osteoblast,RUNX2,PMID: 38057666
+Limb Bud,Chondrogenic progenitors,"SOX9, WWP2",PMID: 38057666
+Limb Bud,Neural cells,ELAVL4,PMID: 39415002
+Limb Bud,Fibroblasts,"COL1A1,COL1A2",PMID: 32769974
+Pituitary Gland,Endocrine cells,"PITX1, GATA2, POU1F1, PAX7, POMC, TBX19",PMID: 33077725
+Pituitary Gland,Neuron,STMN2,PMID: 30789893
+Choroid Plexus,Choroid plexus epithelial cells,"TTR, CLIC6, HTR2C, DYNLRB2","PMID: 35512705, PMID: 38056463,"
+Choroid Plexus,Erythrocytes,HBG2,PMID: 35512705
+Cloaca,Myocyte,MYL3,PMID: 32396864
+Cloaca,Mesenchyme cells,RHD10,PMID: 38057666
+Cloaca,Chondrogenic progenitors,"SOX9, WWP2",PMID: 38057666
+Cloaca,Osteochondral progenitor cells,PRRX1,PMID: 38057666
+Cloaca,Endothelial cells,PLVAP,PMID: 39415002
+Adrenal Gland,Adrenal capsule,RSPO3,PMID: 34493726
+Adrenal Gland,Sympathetic neuroblasts,STMN2,PMID: 33833454
+Adrenal Gland,Adrenal cortex,"STAR, CYP17A1, CYP11B1, MC2R",PMID: 37440461
+Adrenal Gland,Adrenal medulla,TH,PMID: 33833454
+Adrenal Gland,Erythrocytes,HBA2,PMID: 33767450
+Mesonephron,Stem cells,"KRT19, WT1",PMID: 38295793
+Mesonephron,Mesonephric secretory cells,CDH2,PMID: 38295793
+Mesonephron,Mesonephric epithelial cells,"DLK1, GATA2",PMID: 38295793
+Mesonephron,Mesonephric tuber cells,"PAX2, PAX8",PMID: 38295793
+Mesonephron,Podocytes,"NEPH1, NPHS2","PMID: 12660326, PMID: 37556557"
+Mesonephron,Endothelial cells,"APLNR, GYPA","PMID: 35569347, PMID: 28904225"
+Pronephron,Inner cortical fibroblast,FOXD1,DOI: 10.1016/j.xinn.2024.100767
+Pronephron,Outer cortical fibroblast,NTN1,DOI: 10.1016/j.xinn.2024.100767
+Pronephron,Proxirmal tubule,EPHA7,DOI: 10.1016/j.xinn.2024.100767
+Pronephron,Inner medullary fibroblast,FLT1,DOI: 10.1016/j.xinn.2024.100767
+Pronephron,Epithelial cells,DLK1,PMID: 38295793
+Kidney,Podocytes,"PTPRO, NPHS1, NPHS22, PODXL, TGBR3, CLIC6",PMID: 30789893
+Kidney,Sympathetic ganglia,"STMN2, TH",PMID: 30789893
+Kidney,Nephron progenitors,"SIX1, SIX2, CITED1, EYA1, SALL1, MEOX1, GDNF, ETV4, COL2A1, CRABP2",PMID: 30789893
+Kidney,Interstitial progenitor cells,"LHX1, PAX8, JAG1, PAX2, WNT4",PMID: 30789893
+Kidney,Interstitial cells,"COL3A1, COL1A1, DCN",PMID: 30789893
+Kidney,Renal vesicle,SFRP2,PMID: 30789893
+Kidney,Distal tubule,"PAPPA2, MAL, CLCN5, SLC12A1",PMID: 30789893
+Kidney,Early proximal tubule,"LRP2, ANPEP, SLC34A1, SLC13A1, CUBN",PMID: 30789893
+Kidney,Connecting tubule,"ALDH1A1, TACSTD2, CDH1",PMID: 30789893
+Kidney,Collecting duct,"KRT18, KRT8, RET, CLDN7, AQP2, GATA2, MMP7, CALB1",PMID: 30789893
+Kidney,Erythrocytes,HBZ,PMID: 30789893
+Gonad,Sertoli,"AMH, SOX9",PMID: 35794482
+Gonad,Leydig,INSL3,PMID: 35794482
+Gonad,Mesothelial,UPK3B,PMID: 35794482
+Gonad,Mesenchymal,"DCN, PDGFRA",PMID: 35794482
+Gonad,Gonadal interstitial,"ARX, TCF21",PMID: 35794482
+Gonad,Extra gonadal,"GATA2, NR2F1",PMID: 35794482
+Gonad,Epithelial cells,"EPCAM, PAX8",PMID: 35794482
+Gonad,Endothelial cells,CDH5,PMID: 35794482
+Gonad,Supporting cells,"WNT6, FOXL2, GATA4, NR5A1",PMID: 35794482
+Gonad,Erythrocytes,HBA1,PMID: 35794482
+Notochord,Mature notochord,SHH,PMID: 39695233
+Notochord,Notochord progenitors,FOXA2,PMID: 39695233
+Notochord,Erythrocytes,"HBG1, HBG2",PMID: 39237503
+Somite,Anterior primitive streak,"PAX1, PAX9, SOX9",PMID: 27419872
+Somite,Early somites,SOX2,PMID: 31915384
+Somite,Mature somites,"SOX9, COL2A1",PMID: 28178531
+Somite,Chondrocytes,FOXC2,PMID: 27419872
+Somite,Sclerotome,"MYH3, PAX3",PMID: 27419872
+Somite,Dermomyotome,HOXB9,PMID: 31915384
+Myotome,Myogenic progenitors,PAX3,PMID: 32396864
+Myotome,Myocyte,"MYH3, MYOG, MYOD1",PMID: 32396864
+Myotome,Tendon progenitors,SCX,PMID: 38057666
+Myotome,Mesenchyme cells,"MSX1, RDH10",PMID: 38057666
+Myotome,Dermal fibroblasts,"MSX1, TWIST2",PMID: 38057666
+Skeletal Muscle,Fibroadipogenic progenitors,"TTN, COL1A1, CKM",PMID: 33311464
+Skeletal Muscle,Myonuclei,DCN,PMID: 33311464
+Skeletal Muscle,Myotendinous junction,COL22A1,PMID: 33311464
+Sclerotome,Axial skeleton,"SOX9, COL2A1",PMID: 27419872
+Sclerotome,Chondrocytes,"MYH3, PAX3",PMID: 27419872
+Sclerotome,Endoderm,FOXC2,PMID: 27419872
+Sclerotome,Lateral mesoderm,PRRX1,PMID: 27419872
+Sclerotome,Early somites,GATA6,PMID: 32528178
+Sclerotome,Dermomyotome,"PAX1, PAX9",PMID: 9489695
+Bone,Bone progenitor cells,"SOX9, PDGFRA, PRRX1, RUNX2",PMID: 33473154
+Cranial Skeleton,Cranial neural crest cells,"MEIS1, MSX1, SIX1, SOX9",PMID: 37277355
+Cartilage,Cycling chondrocytes,MKI67,PMID: 39567793
+Cartilage,Chondrocytes,"SOX9, ACAN, COL2A1",PMID: 39567793
+Heart,Atrial myocardium,"MYH6, PAM, EPHA4","PMID: 15735645, PMID: 34089560, PMID: 33974931"
+Heart,Atrioventricular cushions,"HAPLN1, VCAN, ID2, ENG","PMID: 23557753, PMID: 9734475, PMID: 21330551, PMID: 10562296"
+Heart,Atrioventricular mesenchyme,"PTN, LGALS1",PMID: 31835037
+Heart,Atrioventricular mesenchyme & cushions,"ID2, DPYSL3",PMID: 31835037
+Heart,Cavities with blood & immune cells,AHSP,PMID: 17607349
+Heart,Compact myocardium,TNNT2,PMID: 31835037
+Heart,Compact ventricular myocardium,"TBX20, HEY2","PMID: 22226977, PMID: 17332425"
+Heart,Cushions,"HAPLN1, VCAN, ID2","PMID: 23557753, PMID: 9734475, PMID: 21330551, PMID: 10562296"
+Heart,Cushions & Endocardium,"PLVAP, TFPI, CGNL1, CDH11, ECE1, HAPLN1, VCAN, ID2","PMID: 22782339, PMID: 14610015, PMID: 17462595, PMID: 32364545, PMID: 14711873, PMID: 23557753, PMID: 9734475, PMID: 21330551, PMID: 10562296"
+Heart,Endocardium,"PLVAP, TFPI, CGNL1, CDH11, ECE1","PMID: 22782339, PMID: 14610015, PMID: 17462595, PMID: 32364545, PMID: 14711873"
+Heart,Epicardium,"TBX18, WT1, TCF21","PMID: 19369973, PMID: 22693350, PMID: 22573622"
+Heart,Epicardium & Pericardium,"TBX18, WT1, TCF21, MEIS2, IGF2","PMID: 19369973, PMID: 22693350, PMID: 22573622, PMID: 39345600, PMID: 31835037"
+Heart,Large vessels,"ACTA2, CNN1, RGS5, TAGLN, ELN","PMID: 36941249, PMID: 31835037"
+Heart,Mediastinal mesenchyme,"IGF2, MARCKS, CXCL12",PMID: 36941249
+Heart,Mediastinal mesenchyme & Epicardium,"LRP2, FHL2",PMID: 31835037
+Heart,Mediastinal mesenchyme & vessels,PECAM1,PMID: 7945775
+Heart,Myocardium,"MYH6, PLN, NPPA, MYH7, SLC2A4",PMID: 21127201
+Heart,Outflow tract,"ELN, CXCL12, FSTL1, MYH10, FLNA","PMID: 25701072, PMID: 26017770, PMID: 12834960, PMID: 24825879, PMID: 17172441"
+Heart,Outflow tract_large vessels,ELN,PMID: 31835037
+Heart,Pericardium,"MEIS2, IGF2","PMID: 39345600, PMID: 31835037"
+Heart,Sinoatrial node,"VSNL1, ALDOC, TBX5, CACNA1D, HCN4, TBX3, HCN1, GJC1, NR2F2, DES","PMID: 33436583, PMID: 35611699, PMID: 25145359, PMID: 21131953, PMID: 36317529, PMID: 33044128, PMID: 24218458, PMID: 37086093, PMID: 33706013, PMID: 36158202"
+Heart,Trabecular myocardium,"TNNT2, TTN, PLN",PMID: 39567769
+Heart,Trabecular ventricular myocardium,"CDKN1C, IRX3, BMP10, S1PR1, GJA5, ENG, NOG, NOTCH1, ETS1","PMID: 10231856, PMID: 10926765, PMID: 15073151, PMID: 21668976, PMID: 25050930, PMID: 25617624, PMID: 17218603, PMID: 17336907, PMID: 35894043"
+Heart,Trabecular ventricular myocardium & Endocardium,"CDKN1C, IRX3, BMP10, S1PR1, GJA5, ENG, NOG, NOTCH1, ETS1, PLVAP, TFPI, CGNL1, CDH11, ECE1","PMID: 10231856, PMID: 10926765, PMID: 15073151, PMID: 21668976, PMID: 25050930, PMID: 25617624, PMID: 17218603, PMID: 17336907, PMID: 35894043, PMID: 22782339, PMID: 14610015, PMID: 17462595, PMID: 32364545, PMID: 14711873"
+Heart,Ventricular myocardium,"MYH7, SLC8A1, ERBB4, FGF12, NAV1, SORBS2","PMID: 22955375, PMID: 37028405, PMID: 37846569, PMID: 24096171, PMID: 24895455, PMID: 32143182"
+Heart,Vessels,PECAM1,PMID: 7945775
+Erythroblasts,Polychromatic erythroblasts,"CD34, GYPA, HBG2, SLC4A1","PMID: 32457162, PMID: 24637361"
+Erythroblasts,Hematopoietic stem/progenitor cells,"CD43, CD44",PMID: 33298886
+Erythroblasts,Proerythroblasts,"CD34, GYPA, HBG2, RPL30","PMID: 32457162, PMID: 24637361"
+Erythroblasts,Orthochromatic erythroblasts,"CD34, GYPA, HBG2, UBB, ALAS2, BSG, TMCC2","PMID: 32457162, PMID: 24637361"
+Erythroblasts,Early basophilic erythroblasts,"CD34, GYPA, HBG2, TFRC, RPL8, AHSP","PMID: 32457162, PMID: 24637361"
+Erythroblasts,Late basophilic erythroblasts,"CD34, GYPA, HBG2, HBA1, HBA2, HBG1, TFRC","PMID: 32457162, PMID: 24637361"
+Erythroblasts,Hemogenic endothelial cells,"PECAM1, CD34",PMID: 33298886
+Erythroblasts,Fibroblasts,"COL1A2, DCN, COL1A1, COL3A1",PMID: 37566633
+Erythroblasts,Erythrocytes,"HBZ, HBA1, HBG1, HBA2, HBZ, HBG2, HBE1",PMID: 33352111
+Endothelium,Blood-Brain barrier endothelial cells,"CDH5, KDR",PMID: 39210068
+Endothelium,Vascular endothelial cells,SPARC,PMID: 35175782
+Blood Vessel,Myeloid progenitor cells,"ID2, VCAM","PMID: 38287103, PMID: 37442359"
+Blood Vessel,Erythrocytes,"HBB, HBA1, HBA2",PMID: 35052472
+Blood Vessel,Artery endothelial cells,GJA5,PMID: 20530546
+Blood Vessel,Vascular smooth muscle cells,ACTA2,PMID: 26934405
+Blood Vessel,Perivascular fibroblasts,"DCN, SFRP2","PMID: 35084939, PMID: 29080679"
+Blood Vessel,Endothelial cells,CLDN5,PMID: 35084939
+Mesenchyme,Osteoblast,RUNX2,PMID: 38057666
+Mesenchyme,Proliferating chondrocyte,"SOX9, COL2A1",PMID: 38057666
+Mesenchyme,Mesenchyme cells,"MSX1, RDH10",PMID: 38057666
+Mesenchyme,Myogenic progenitors,PAX3,PMID: 32396864
+Mesenchyme,Venous endothelial,PLVAP,PMID: 39415002
+Mesenchyme,Osteochondral progenitor cells,PRRX1,PMID: 38057666
+Mesenchyme,Myocyte,"MYH3, MYOG",PMID: 32396864
+Mesenchyme,Dermal fibroblasts,TWIST2,PMID: 38057666
+Mesenchyme,Fibroblasts,"COL1A1, COL1A2",PMID: 32769974
+Mesenchyme,Erythrocytes,ALAS2,PMID: 39415002
+Connective Tissue,Bipotent osteochondral progenitor cells,"COL1A1, COL3A1","PMID: 35123072, PMID: 35153292"
+Connective Tissue,Preadipocytes,PHF5A,PMID: 35123072
+Connective Tissue,Erythrocytes,HBB,PMID: 35052472
+Septum Transversum,Mesenchyme cells,LHX2,PMID: 38057666
+Septum Transversum,Smooth muscle,"PLN, ACTA2",PMID: 38057666
+Thymus,Stromal cells,"ACTA2, DCN",PMID: 39237503
+Thymus,Epithelial cells,EPCAM,PMID: 36513063
+Thymus,T cells,"CD3D, CD3E",PMID: 39237503
+Thymus,Erythrocytes,"HBG1, HBG2",PMID: 39237503
+Thyroid,Thyrocytes,"TG, EPCAM, KRT18",PMID: 39674047
+Thyroid,T/NK/Myeloid cells,"CD3D, CD3E, CD3G, CD247, S100A8, S100A9, CD14",PMID: 39674047
+Thyroid,Fibroblasts,"COL1A1, COL1A2, COL3A1",PMID: 39674047
+Thyroid,Endothelial cells,"PECAM1, CD34",PMID: 39674047
+Trachea,Secretory cells,"SCGB1A1, SCGB3A1, SCGB3A2","PMID: 33473155, PMID: 32726565"
+Trachea,Smooth muscle cells,"CNN1, ACTG2, ACTA2","PMID: 33473155, PMID: 32726565"
+Trachea,Basal cells,"AQP3, KRT5","PMID: 33473155, PMID: 32726565"
+Trachea,Fibroblasts,"DCN, COL1A1, COL1A2","PMID: 33473155, PMID: 32726565"
+Trachea,Macrophages,"SCD, APOC1","PMID: 33473155, PMID: 32726565"
+Hepatic Diverticulum,Hepatoblasts,SPINK1,PMID: 36109670
+Hepatic Diverticulum,Hepatic stellate cells,"COL1A1, DES",PMID: 36109670
+Liver,Hepatoblasts,SPINK1,PMID: 36109670
+Liver,Hepatic stellate cells,"COL1A1, DES",PMID: 36109670
+Liver,Cholangiocytes,"SOX4, CD24",PMID: 36109670
+Liver,Hepatocytes & Erythrocytes,"AFP, APOA1, APOC3, TTR, FGB, AHSG, SERPINA1, ALB, GSTA1(Hepatocytes) & ALAS2, HBA1(Erythrocytes)",PMID: 36109670
+Lung Primordium,Stromal cells,"PDGFRA, PDGFRB, COL1A1, FHL1, FOXF1",PMID: 37085732
+Lung Primordium,Epithelial progenitors,"NKX2-1, FOXA2, FOXA1, SOX2, FOXA2, WFDC2",PMID: 37085732
+Lung Primordium,Proerythroblasts,"ALAS2, SPTA1, RHAG, FTH1",PMID: 37085732
+Lung Primordium,Endotheliocytes,"KDR, PECAM1, CDH5, EMCN, ECSCR",PMID: 37085732
+Lung Primordium,Neural crests,"SOX10, NGFR, TUBB3, HAND2, FOXD3",PMID: 37085732
+Lung Primordium,Macrophages,"MSR1, MRC1, FCER1G",PMID: 37085732
+Lung,Proximal airway epithelial progenitors,"CRLF1, FOXA2, SCGB3A2, CYTL1, NDUFA4L2","PMID: 36493756, PMID: 36493756"
+Lung,Early mesothelial cells,"SFRP2, TNNI1",PMID: 36493756
+Lung,Distal tip epithelial cells,"CRLF1, FOXA2, SOX9","PMID: 36493756, PMID: 36493756"
+Lung,Distal airway epithelial progenitors,"CRLF1, FOXA2, SCGB3A2, CYTL1","PMID: 36493756, PMID: 36493756"
+Lung,Alveolar fibroblasts,"PDGFRA, TCF21, TSHZ3, MYLK, GYG1","PMID: 36493756, PMID: 36493756"
+Lung,Interm fibroblasts,"PDGFRA, TCF21, TSHZ3, CNTCAP2","PMID: 36493756, PMID: 36493756"
+Lung,Airway fibroblasts,"PDGFRA, TCF21, TSHZ3, S100A4",PMID: 36493756
+Lung,Adventitial fibroblasts,"PDGFRA, TCF21, TSHZ3, SFRP2, TIMP3","PMID: 36493756, PMID: 36493756"
+Pancreas Bud,Duct cells,"ANXA4, SLC4A4, PDX1",PMID: 36513063
+Pancreas,Mesenchyme cells,"COL3A1, COL1A1",PMID: 36513063
+Pancreas,Duct cells,"ANXA4, SLC4A4, PDX1",PMID: 36513063
+Pancreas,Epithelial cells,EPCAM,PMID: 36513063
+Pancreas,Erythrocytes,HBA2,PMID: 36513063
+Pharyngeal,Pharyngeal endoderm,"EPCAM, PAX9",PMID: 35075189
+Pharyngeal,Stromal cells,COL1A1,PMID: 37085732
+Pharyngeal,Myoepithelial cells,"ACTA2, TAGLN, MYL9",PMID: 35075189
+Pharyngeal,Mesenchyme cells,"TBX1, MSX1, VIM, CLDN5, COL1A1, PRRX1",PMID: 35075189
+Pharyngeal,Early respiratory lineages,"IRX1, IRX2",PMID: 35075189
+Pharyngeal,Early dental mesenchyme,"TFAP2B, LHX6",PMID: 35974052
+Pharyngeal,Chondroblast,"ACAN, SOX9, SFRP2",PMID: 33473154
+Pharyngeal,Glandular epithelium,"VIM, CNN1, S100B",PMID: 35075189
+Stomach,Stem cells,"TNFRSF19, SOX9",PMID: 29802404
+Stomach,Stomach stromal cells,VIM,PMID: 29802404
+Stomach,Endothelial cells,EPCAM,PMID: 29802404
+Stomach,Progenitor at neck,"ECE1, PROM1",PMID: 29802404
+Stomach,Smooth muscle cells,ACTA2,PMID: 26934405
+Stomach,Erythrocytes,"HBA1, HBG1","PMID: 35052472, PMID: 31698466"
+Primitive Gut,Hindgut endoderm,SOX2,PMID: 35618699
+Primitive Gut,Foregut endoderm,"CDX2, CDX1, LGR5",PMID: 35618699；PMID: 28078320
+Gut,Stromal cells,FOXF1,PMID: 37085732
+Gut,Muscularis,"TAGLN, DES, CNN1, ACTG2",PMID: 33406409
+Gut,Fibroblasts,"COL2A1, COL1A1",PMID: 33406409
+Gut,Epithelium,"EPCAM, FABP1, MT1G, APOA1",PMID: 33406409
+Gut,Myofibroblasts,PITX1,PMID: 33406409
+Gut,Endothelium,"CDH5, CLDN5, C2CD48, PECAM1, RAMP2",PMID: 33406409

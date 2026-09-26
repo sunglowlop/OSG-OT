@@ -1,0 +1,25 @@
+stage_idx,stage,celltype,mass
+0,CS14-15,Hepatoblasts,0.2129319955406912
+0,CS14-15,Hepatocytes & Erythrocytes,0.0
+0,CS14-15,Cholangiocytes,0.7870680044593088
+0,CS14-15,Hepatic stellate cells,0.0
+1,CS17,Hepatoblasts,2.948913376730242
+1,CS17,Hepatocytes & Erythrocytes,0.0
+1,CS17,Cholangiocytes,2.116837301353184
+1,CS17,Hepatic stellate cells,0.0
+2,CS18,Hepatoblasts,8.802559055767311
+2,CS18,Hepatocytes & Erythrocytes,1.1212338193001548
+2,CS18,Cholangiocytes,0.24345356342980984
+2,CS18,Hepatic stellate cells,0.007876382509704287
+3,CS19,Hepatoblasts,14.885273739225312
+3,CS19,Hepatocytes & Erythrocytes,1.7680728788396047
+3,CS19,Cholangiocytes,0.0
+3,CS19,Hepatic stellate cells,0.0
+4,CS20,Hepatoblasts,8.283721725920437
+4,CS20,Hepatocytes & Erythrocytes,17.121737204519178
+4,CS20,Cholangiocytes,0.0
+4,CS20,Hepatic stellate cells,0.025324768862771223
+5,CS23,Hepatoblasts,20.26128700298856
+5,CS23,Hepatocytes & Erythrocytes,40.86290384202755
+5,CS23,Cholangiocytes,0.0
+5,CS23,Hepatic stellate cells,0.11781202938682436

@@ -1,0 +1,177 @@
+group,block,gene,column,own,mean_expr,frac_expr,mean_z,t,rank,used_in_h,source
+heart_ventricular,early ventricular,NPPA,"Ventricular
+CS14-15",1,3.1696844,0.9512195121951219,0.23894188,29.813453674316406,1,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPA,"Ventricular
+CS23",1,0.94880706,0.36655079181151023,-0.91463906,29.813453674316406,1,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPA,"Atrial
+CS14-15",0,2.7391965,0.8651315789473685,0.015335521,29.813453674316406,1,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPA,"Atrial
+CS23",0,3.637667,0.9337511190689346,0.4820242,29.813453674316406,1,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPB,"Ventricular
+CS14-15",1,1.8531582,0.7967479674796748,1.2657369,28.95045661926269,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPB,"Ventricular
+CS23",1,0.06740095,0.030127462340672075,-0.43657073,28.95045661926269,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPB,"Atrial
+CS14-15",0,1.1317114,0.5230263157894737,0.57800376,28.95045661926269,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,NPPB,"Atrial
+CS23",0,0.30186644,0.11638316920322292,-0.21306197,28.95045661926269,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_ventricular,early ventricular,MYH6,"Ventricular
+CS14-15",1,1.9292085,0.8482384823848238,0.3597316,19.531763076782227,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_ventricular,early ventricular,MYH6,"Ventricular
+CS23",1,0.7224959,0.30088837388953266,-0.36118895,19.531763076782227,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_ventricular,early ventricular,MYH6,"Atrial
+CS14-15",0,2.6735654,0.881578947368421,0.80442923,19.531763076782227,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_ventricular,early ventricular,MYH6,"Atrial
+CS23",0,4.326991,0.9803043867502238,1.7922276,19.531763076782227,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_ventricular,early ventricular,MYL4,"Ventricular
+CS14-15",1,3.5011168,1.0,0.69634235,16.69413948059082,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_ventricular,early ventricular,MYL4,"Ventricular
+CS23",1,2.9768884,0.9262263422170722,0.31199405,16.69413948059082,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_ventricular,early ventricular,MYL4,"Atrial
+CS14-15",0,2.7240953,0.9375,0.12665372,16.69413948059082,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_ventricular,early ventricular,MYL4,"Atrial
+CS23",0,2.3875659,0.7958818263205013,-0.12007933,16.69413948059082,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_ventricular,early ventricular,BMP10,"Ventricular
+CS14-15",1,0.22902222,0.13550135501355012,0.6690194,7.173886775970459,5,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,BMP10,"Ventricular
+CS23",1,0.0,0.0,-0.14231491,7.173886775970459,5,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,BMP10,"Atrial
+CS14-15",0,0.007853331,0.006578947368421052,-0.114493705,7.173886775970459,5,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,BMP10,"Atrial
+CS23",0,0.011973305,0.004476275738585497,-0.09989828,7.173886775970459,5,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,GJA5,"Ventricular
+CS14-15",1,0.34062877,0.21138211382113822,0.27829394,6.790560722351074,6,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,GJA5,"Ventricular
+CS23",1,0.08860754,0.04016994978756277,-0.1461995,6.790560722351074,6,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,GJA5,"Atrial
+CS14-15",0,0.2074092,0.11513157894736842,0.05390478,6.790560722351074,6,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,early ventricular,GJA5,"Atrial
+CS23",0,0.34941125,0.1360787824529991,0.29308674,6.790560722351074,6,0,2b row 23 Trabecular ventricular myocardium
+heart_ventricular,mature ventricular,MYH7,"Ventricular
+CS14-15",1,3.0116725,0.991869918699187,0.24218754,41.33338928222656,1,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,MYH7,"Ventricular
+CS23",1,4.4280477,0.9996137504828119,1.0828395,41.33338928222656,1,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,MYH7,"Atrial
+CS14-15",0,0.75976664,0.3848684210526316,-1.0943714,41.33338928222656,1,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,MYH7,"Atrial
+CS23",0,1.0540487,0.39480752014324083,-0.91970825,41.33338928222656,1,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,MYL2,"Ventricular
+CS14-15",1,1.4856396,0.6775067750677507,-0.3037068,23.032527923583984,2,1,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,MYL2,"Ventricular
+CS23",1,3.0104454,0.9076863653920433,0.63076335,23.032527923583984,2,1,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,MYL2,"Atrial
+CS14-15",0,0.19732192,0.11842105263157894,-1.0932463,23.032527923583984,2,1,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,MYL2,"Atrial
+CS23",0,0.37324786,0.1504028648164727,-0.9854309,23.032527923583984,2,1,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,FGF12,"Ventricular
+CS14-15",1,0.61677045,0.3333333333333333,0.0188364,15.935684204101562,3,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,FGF12,"Ventricular
+CS23",1,1.5398496,0.5376593279258401,0.8554208,15.935684204101562,3,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,FGF12,"Atrial
+CS14-15",0,0.11613237,0.07236842105263158,-0.43489066,15.935684204101562,3,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,FGF12,"Atrial
+CS23",0,0.7644666,0.279319606087735,0.15269303,15.935684204101562,3,1,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,TNNI3,"Ventricular
+CS14-15",1,1.3549479,0.7479674796747967,0.013294013,13.558910369873049,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,TNNI3,"Ventricular
+CS23",1,2.0977244,0.7578215527230591,0.5841716,13.558910369873049,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,TNNI3,"Atrial
+CS14-15",0,0.6807773,0.3717105263157895,-0.50485474,13.558910369873049,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,TNNI3,"Atrial
+CS23",0,1.2587595,0.4726947179946285,-0.06063356,13.558910369873049,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_ventricular,mature ventricular,TTN,"Ventricular
+CS14-15",1,3.4106069,0.989159891598916,0.60144895,13.0185546875,5,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,TTN,"Ventricular
+CS23",1,3.9232488,0.9803012746234068,0.92170566,13.0185546875,5,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,TTN,"Atrial
+CS14-15",0,2.3223264,0.8552631578947368,-0.07841883,13.0185546875,5,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,TTN,"Atrial
+CS23",0,3.2046344,0.8800358102059087,0.4727746,13.0185546875,5,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,NAV1,"Ventricular
+CS14-15",1,0.6028812,0.3794037940379404,0.024287058,12.635584831237791,6,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,NAV1,"Ventricular
+CS23",1,1.2450024,0.48744689069138664,0.6647927,12.635584831237791,6,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,NAV1,"Atrial
+CS14-15",0,0.25580266,0.1611842105263158,-0.32191825,12.635584831237791,6,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_ventricular,mature ventricular,NAV1,"Atrial
+CS23",0,0.20099652,0.08683974932855863,-0.37658653,12.635584831237791,6,0,2b rows 25/7/22 Ventricular / Compact ventricular / Trabecular myocardium
+heart_atrial,early atrial,MYL3,"Ventricular
+CS14-15",0,3.764405,1.0,0.68425965,17.284875869750977,1,1,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,MYL3,"Ventricular
+CS23",0,3.5285912,0.9830050212437235,0.522336,17.284875869750977,1,1,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,MYL3,"Atrial
+CS14-15",1,2.640492,0.9243421052631579,-0.08748601,17.284875869750977,1,1,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,MYL3,"Atrial
+CS23",1,1.3515166,0.5094001790510295,-0.9725734,17.284875869750977,1,1,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,NPPB,"Ventricular
+CS14-15",0,1.8531582,0.7967479674796748,1.2657369,11.229891777038574,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,early atrial,NPPB,"Ventricular
+CS23",0,0.06740095,0.030127462340672075,-0.43657073,11.229891777038574,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,early atrial,NPPB,"Atrial
+CS14-15",1,1.1317114,0.5230263157894737,0.57800376,11.229891777038574,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,early atrial,NPPB,"Atrial
+CS23",1,0.30186644,0.11638316920322292,-0.21306197,11.229891777038574,2,1,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,early atrial,TNNI1,"Ventricular
+CS14-15",0,3.3459551,0.997289972899729,0.7059477,5.30759334564209,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,early atrial,TNNI1,"Ventricular
+CS23",0,3.179718,0.9563538045577443,0.57981193,5.30759334564209,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,early atrial,TNNI1,"Atrial
+CS14-15",1,2.677065,0.9605263157894737,0.19841325,5.30759334564209,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,early atrial,TNNI1,"Atrial
+CS23",1,2.3341238,0.7806624888093107,-0.061800458,5.30759334564209,3,1,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,early atrial,MYL4,"Ventricular
+CS14-15",0,3.5011168,1.0,0.69634235,4.857765197753906,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,MYL4,"Ventricular
+CS23",0,2.9768884,0.9262263422170722,0.31199405,4.857765197753906,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,MYL4,"Atrial
+CS14-15",1,2.7240953,0.9375,0.12665372,4.857765197753906,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,early atrial,MYL4,"Atrial
+CS23",1,2.3875659,0.7958818263205013,-0.12007933,4.857765197753906,4,0,PMID 22955375 (England & Loughna 2013 Cell Mol Life Sci) cardiac myosin light chains
+heart_atrial,mature atrial,PAM,"Ventricular
+CS14-15",0,0.78782296,0.4878048780487805,-0.10517641,23.875030517578125,1,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,PAM,"Ventricular
+CS23",0,0.74952537,0.31595210505986865,-0.13537718,23.875030517578125,1,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,PAM,"Atrial
+CS14-15",1,0.79690963,0.42105263157894735,-0.09801081,23.875030517578125,1,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,PAM,"Atrial
+CS23",1,2.517758,0.7967770814682185,1.2590207,23.875030517578125,1,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,MYH6,"Ventricular
+CS14-15",0,1.9292085,0.8482384823848238,0.3597316,20.80829620361328,2,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,MYH6,"Ventricular
+CS23",0,0.7224959,0.30088837388953266,-0.36118895,20.80829620361328,2,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,MYH6,"Atrial
+CS14-15",1,2.6735654,0.881578947368421,0.80442923,20.80829620361328,2,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,MYH6,"Atrial
+CS23",1,4.326991,0.9803043867502238,1.7922276,20.80829620361328,2,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,EPHA4,"Ventricular
+CS14-15",0,0.15003204,0.0948509485094851,0.038281698,10.196688652038574,3,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,EPHA4,"Ventricular
+CS23",0,0.037006006,0.01738122827346466,-0.1780967,10.196688652038574,3,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,EPHA4,"Atrial
+CS14-15",1,0.15684617,0.08223684210526316,0.051326733,10.196688652038574,3,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,EPHA4,"Atrial
+CS23",1,0.6314779,0.24082363473589974,0.9599675,10.196688652038574,3,1,2b row 1 Atrial myocardium
+heart_atrial,mature atrial,MYL7,"Ventricular
+CS14-15",0,4.3763366,1.0,-0.07738092,9.948074340820312,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,mature atrial,MYL7,"Ventricular
+CS23",0,5.0082254,1.0,0.34349102,9.948074340820312,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,mature atrial,MYL7,"Atrial
+CS14-15",1,4.5880384,1.0,0.06362411,9.948074340820312,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,mature atrial,MYL7,"Atrial
+CS23",1,5.11186,0.999104744852283,0.41251665,9.948074340820312,4,0,PMID 32271675 (Guo & Pu 2020 Circ Res) fetal-type
+heart_atrial,mature atrial,NPPA,"Ventricular
+CS14-15",0,3.1696844,0.9512195121951219,0.23894188,9.409164428710938,5,0,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,mature atrial,NPPA,"Ventricular
+CS23",0,0.94880706,0.36655079181151023,-0.91463906,9.409164428710938,5,0,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,mature atrial,NPPA,"Atrial
+CS14-15",1,2.7391965,0.8651315789473685,0.015335521,9.409164428710938,5,0,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,mature atrial,NPPA,"Atrial
+CS23",1,3.637667,0.9337511190689346,0.4820242,9.409164428710938,5,0,PMID 23851052 (Sergeeva & Christoffels 2013 BBA) natriuretic peptides in heart development
+heart_atrial,mature atrial,RYR2,"Ventricular
+CS14-15",0,1.5255964,0.7181571815718157,0.35746646,8.418817520141602,6,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_atrial,mature atrial,RYR2,"Ventricular
+CS23",0,1.899396,0.645422943221321,0.6383584,8.418817520141602,6,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_atrial,mature atrial,RYR2,"Atrial
+CS14-15",1,0.7664116,0.3881578947368421,-0.21302377,8.418817520141602,6,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
+heart_atrial,mature atrial,RYR2,"Atrial
+CS23",1,1.401319,0.4780662488809311,0.26407802,8.418817520141602,6,0,PMID 32271675 (Guo & Pu 2020 Circ Res) mature-type
